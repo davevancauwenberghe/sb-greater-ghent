@@ -17,7 +17,7 @@ City code `GENT` · version 0.1.0 · tested on Subway Builder 1.8.12 · difficul
 |---|---|---|
 | Residents | [Statbel](https://statbel.fgov.be/en/open-data): population per statistical sector, 2025 | Each sector's population is spread over its residential buildings by floor area (Overture footprints × storeys). |
 | Workers | — | Residents × 0.45. This employment rate is an assumption, not an official figure. |
-| Jobs | No official workplace data | Floor area per building type, divided by typical m² per job. Shops, offices, cafés and practices that OpenStreetMap puts in a building count as workplaces there; buildings on hospital and university sites count as such; halls without a known number of floors count as one storey. UZ Gent is set to its 7,052 staff in 2025. All jobs together equal the number of workers (a closed region). |
+| Jobs | No official workplace data | Floor area per building type, divided by typical m² per job. Shops, offices, cafés and practices that OpenStreetMap puts in a building count as workplaces there; buildings on hospital and university sites count as such; halls without a known number of floors count as one storey. UZ Gent is set to its 7,052 staff in 2025 ([UZ Gent](https://www.uzgent.be/nl/over-het-uz-gent)). All jobs together equal the number of workers (a closed region). |
 | Trains | NMBS/SNCB, "2025 Reizigersaantallen – Nombre de voyageurs" | All 28 stations in the map are outside connections, with half the journeys that begin there on an average weekday: the other half are residents leaving, who are already workers. Gent-Sint-Pieters: 19,260 a day, Gent-Dampoort: 3,120. |
 | Commutes | — | A doubly constrained gravity model, calibrated on a mean commute of 9 km (straight line × 1.3). Driving times and distances by road with OSRM: on average 9.9 km and 13.5 minutes. |
 
@@ -34,6 +34,7 @@ The map data is made available under the [Open Database License (ODbL) 1.0](http
 - data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL;
 - buildings from the [Overture Maps Foundation](https://overturemaps.org/), ODbL;
 - [Statbel open data](https://statbel.fgov.be/en/open-data) (statistical sectors and population);
-- NMBS/SNCB passenger counts 2025.
+- NMBS/SNCB passenger counts 2025;
+- UZ Gent's staff figure for 2025.
 
 The map files were made with [Depot](https://github.com/Subway-Builder-Modded/depot).
