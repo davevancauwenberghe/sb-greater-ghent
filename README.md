@@ -1,5 +1,7 @@
 # Greater Ghent — a Subway Builder map
 
+![Greater Ghent: the 2,274 demand points, from mostly homes (blue) to mostly jobs (amber), with the 28 train stations as rings](images/cover.webp)
+
 The first Flemish map on [Railyard](https://subwaybuildermodded.com/railyard), and the second Belgian one after Brussels. Ghent with all its sub-municipalities and the towns around it, from Eeklo and Zelzate to Deinze, Aalter and Wetteren: finally give the City of Artevelde a metro.
 
 City code `GENT` · version 0.1.0 · tested on Subway Builder 1.8.12 · difficulty hard
@@ -29,7 +31,7 @@ Through Railyard, once the listing is live.
 
 ## License and attribution
 
-The map data is made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/); see [LICENSE](LICENSE). It contains:
+The map data is made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/); the full text is in [LICENSE](LICENSE), the attribution in [NOTICE](NOTICE). It contains:
 
 - data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL;
 - buildings from the [Overture Maps Foundation](https://overturemaps.org/), ODbL;
