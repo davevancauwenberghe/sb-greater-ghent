@@ -1,0 +1,32 @@
+name: Problem with the map
+description: Something wrong or missing in Greater Ghent
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: For example a missing station, a road in the wrong place, or demand that looks off.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the map?
+      description: A town, a street or a station.
+  - type: input
+    id: map-version
+    attributes:
+      label: Map version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: Subway Builder version
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Optional. Drag an image into this box.

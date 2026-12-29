@@ -29,6 +29,12 @@ City code `GENT` · version 0.1.0 · tested on Subway Builder 1.8.12 · difficul
 
 Through Railyard, once the listing is live.
 
+The files Railyard installs are attached to every release: `GENT.zip`, with `manifest.json` and `SHA256SUMS` to check it. The newest version is always under [Releases → latest](https://github.com/davevancauwenberghe/sb-greater-ghent/releases/latest).
+
+## Feedback
+
+Something wrong or missing in the map, such as a station, a road or demand that looks off? [Open an issue](https://github.com/davevancauwenberghe/sb-greater-ghent/issues/new/choose).
+
 ## License and attribution
 
 The map data is made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/); the full text is in [LICENSE](LICENSE), the attribution in [NOTICE](NOTICE). It contains:
