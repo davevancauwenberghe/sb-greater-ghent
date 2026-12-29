@@ -1,0 +1,14 @@
+Greater Ghent — a Subway Builder map
+
+This database (the map data in the release files of this repository) is made
+available under the Open Database License (ODbL) 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Any rights in individual contents of the database are licensed under the
+Database Contents License: https://opendatacommons.org/licenses/dbcl/1-0/
+
+It contains:
+- data © OpenStreetMap contributors (https://www.openstreetmap.org/copyright), ODbL 1.0
+- buildings from the Overture Maps Foundation (https://overturemaps.org/), ODbL 1.0
+- Statbel open data (https://statbel.fgov.be/en/open-data)
+- NMBS/SNCB passenger counts 2025
